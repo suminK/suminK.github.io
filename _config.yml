@@ -46,8 +46,12 @@ exclude:
   - .sass-cache
   - .jekyll-cache
 
-# The CV remains available by direct URL, outside the navigation and sitemap.
+# Keep the verification file and CV accessible by direct URL but out of the sitemap.
 defaults:
+  - scope:
+      path: "google083eb6d3d666966c.html"
+    values:
+      sitemap: false
   - scope:
       path: "files/Sumin_CV.pdf"
     values:
