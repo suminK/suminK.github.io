@@ -34,10 +34,6 @@ author:
   linkedin: sumink
   googlescholar: "https://scholar.google.com/citations?user=G7kVQqwAAAAJ&hl=en&oi=ao"
 
-analytics:
-  google:
-    tracking_id: "G-KH47P88FLS"
-
 include:
   - _pages
 exclude:

@@ -18,7 +18,7 @@ bundle install
 bundle exec jekyll serve --config _config.yml,_config.dev.yml
 ```
 
-Open [localhost:4000](http://localhost:4000/). Analytics runs only in production.
+Open [localhost:4000](http://localhost:4000/).
 
 ## Credits
 
