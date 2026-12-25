@@ -1,0 +1,45 @@
+title: Sumin Kang
+name: Sumin Kang
+description: Assistant Professor at Korea Aerospace University
+url: https://sumink.github.io
+baseurl: ""
+repository: suminK/suminK.github.io
+timezone: Asia/Seoul
+
+author:
+  name: Sumin Kang
+  avatar: profile.jpg
+  email: suminkang@kau.ac.kr
+  github: suminK
+  linkedin: sumink
+  googlescholar: "https://scholar.google.com/citations?user=G7kVQqwAAAAJ&hl=en&oi=ao"
+
+analytics:
+  google:
+    tracking_id: "G-KH47P88FLS"
+
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
+
+# The CV remains available by direct URL, outside the navigation and sitemap.
+defaults:
+  - scope:
+      path: "files/Sumin_CV.pdf"
+    values:
+      sitemap: false
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+sass:
+  style: compressed

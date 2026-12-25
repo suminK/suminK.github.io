@@ -1,0 +1,11 @@
+_site/
+.bundle/
+vendor/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+Gemfile.lock
+.DS_Store
+._*
+.env
+.env.*
