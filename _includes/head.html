@@ -33,7 +33,7 @@
       "name": {{ site.author.affiliation | jsonify }},
       "alternateName": {{ site.author.affiliation_ko | jsonify }}
     },
-    "knowsAbout": {{ site.author.research_topics | jsonify }},
+    "knowsAbout": {{ site.author.methodologies | concat: site.author.applications | concat: site.author.research_topics_ko | jsonify }},
     "url": {{ '/' | absolute_url | jsonify }},
     "sameAs": [
       {{ site.author.github | prepend: 'https://github.com/' | jsonify }},

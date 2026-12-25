@@ -13,17 +13,21 @@ author:
   affiliation_ko: 한국항공대학교
   job_title: Assistant Professor
   job_title_ko: 조교수
-  research_topics:
-    - 물류
-    - 최적화
-    - 확률적최적화
-    - Logistics
-    - Optimization
+  methodologies:
     - Stochastic optimization
     - Integer programming
     - Distributionally robust optimization
+    - AI-integrated optimization
+    - Approximation and decomposition methods
+  applications:
+    - Logistics
     - Transportation
-    - Network optimization
+    - Network optimization and analysis
+    - Network interdiction (attacker–defender models)
+  research_topics_ko:
+    - 물류
+    - 최적화
+    - 확률적최적화
   avatar: profile.jpg
   email: suminkang@kau.ac.kr
   github: suminK
