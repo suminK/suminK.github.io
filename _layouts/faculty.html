@@ -55,8 +55,8 @@
       <header class="intro">
         <div>
           <h1>{{ person.name }}</h1>
-          <p>Assistant Professor <span>·</span> Logistics Major</p>
-          <p>Korea Aerospace University</p>
+          <p>{{ person.job_title }} <span>·</span> Logistics Major</p>
+          <p>{{ person.affiliation }}</p>
         </div>
         {% include lattice.html %}
       </header>

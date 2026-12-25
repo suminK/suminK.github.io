@@ -5,7 +5,7 @@ permalink: /
 redirect_from:
   - /about/
   - /about.html
-excerpt: "Sumin Kang studies stochastic optimization and integer programming at Korea Aerospace University, with applications in logistics and transportation."
+excerpt: "Sumin Kang studies stochastic optimization and integer programming at Korea Aerospace University. 한국항공대학교 강수민 조교수의 연구 분야는 물류, 최적화, 확률적최적화입니다."
 ---
 I study **stochastic optimization** and **integer programming**, with applications in logistics and transportation systems.
 

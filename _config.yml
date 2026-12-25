@@ -8,6 +8,22 @@ timezone: Asia/Seoul
 
 author:
   name: Sumin Kang
+  name_ko: 강수민
+  affiliation: Korea Aerospace University
+  affiliation_ko: 한국항공대학교
+  job_title: Assistant Professor
+  job_title_ko: 조교수
+  research_topics:
+    - 물류
+    - 최적화
+    - 확률적최적화
+    - Logistics
+    - Optimization
+    - Stochastic optimization
+    - Integer programming
+    - Distributionally robust optimization
+    - Transportation
+    - Network optimization
   avatar: profile.jpg
   email: suminkang@kau.ac.kr
   github: suminK
