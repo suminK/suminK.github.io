@@ -1,0 +1,56 @@
+{% assign full_image = include.detail | default: include.preview | prepend: '/images/' | relative_url %}
+<a class="figure-preview" id="{{ include.id }}-preview" href="{{ full_image }}" aria-haspopup="dialog" aria-controls="{{ include.id }}-detail">
+  <img src="{{ include.preview | prepend: '/images/' | relative_url }}" width="304" height="228" loading="lazy" alt="{{ include.alt }}">
+  <span>
+    <svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+      <circle cx="8" cy="8" r="6"/>
+      <path d="M12.5 12.5L18 18M5.5 8h5M8 5.5v5"/>
+    </svg>
+    {{ include.label }}
+  </span>
+</a>
+<dialog class="figure-detail" id="{{ include.id }}-detail" aria-labelledby="{{ include.id }}-title">
+  <form method="dialog">
+    <h3 id="{{ include.id }}-title">{{ include.title }}</h3>
+    <button type="submit" autofocus>Close <span aria-hidden="true">&times;</span></button>
+  </form>
+  <figure>
+    {% if include.id == 'lattivo' %}
+    {% include lattivo-example.svg %}
+    {% else %}
+    <img src="{{ full_image }}" width="864" height="648" alt="{{ include.alt }}">
+    {% endif %}
+    {% if include.id == 'bound' %}
+    <figcaption class="recourse-model">
+      <div>
+        <math>
+          <mi>Q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo>
+          <msub><mi mathvariant="normal">&#x1D53C;</mi><mi>&#x03C9;</mi></msub>
+          <mo stretchy="false">[</mo><msub><mi>v</mi><mi>&#x03C9;</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo>
+        </math>
+        <math>
+          <msub><mi>v</mi><mi>&#x03C9;</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo>
+          <mo stretchy="false">&#x2308;</mo>
+          <mrow><mo form="prefix" stretchy="false">|</mo><mi>x</mi><mo>&#x2212;</mo><mi>&#x03C9;</mi><mo form="postfix" stretchy="false">|</mo></mrow>
+          <mo stretchy="false">&#x2309;</mo>
+        </math>
+        <math><mi>x</mi><mo>&#x2208;</mo><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="false">]</mo></math>
+      </div>
+      <div>
+        <math>
+          <mi>&#x03C9;</mi><mo>&#x2208;</mo><mi mathvariant="normal">&#x03A9;</mi><mo>=</mo>
+          <mo stretchy="false">{</mo><mn>1.75</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>2.25</mn><mo stretchy="false">}</mo>
+        </math>
+        <math>
+          <mi>p</mi><mo>=</mo><mo>(</mo>
+          <mfrac><mn>2</mn><mn>9</mn></mfrac><mo>,</mo>
+          <mfrac><mn>3</mn><mn>9</mn></mfrac><mo>,</mo>
+          <mfrac><mn>4</mn><mn>9</mn></mfrac><mo>)</mo>
+        </math>
+      </div>
+    </figcaption>
+    {% else %}
+    <figcaption><a href="{{ page.lattivo_example }}" target="_blank" rel="noopener noreferrer">Try the 3D example in LattiVO</a></figcaption>
+    {% endif %}
+  </figure>
+</dialog>
